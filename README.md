@@ -6,6 +6,7 @@ AI-powered image generation app with TRMNL e-ink display sync. Generate stunning
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Bun](https://img.shields.io/badge/Bun-1.0+-black.svg)
 ![React](https://img.shields.io/badge/React-19-61dafb.svg)
+[![Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=221038)](https://trmnl.com/recipes/221038)
 
 ## Features
 
